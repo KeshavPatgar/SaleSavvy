@@ -199,8 +199,8 @@ npm run dev
 ## 👨‍💻 Author
 
 **Keshav Kumar Patgar**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Keshav Kumar Patgar](https://linkedin.com/in/yourprofile)
+- GitHub: [@KeshavPatgar](https://github.com/KeshavPatgar)
+- LinkedIn: [Keshav Kumar Patgar](https://www.linkedin.com/in/keshavpatgar)
 
 ---
 *If you find this project interesting or helpful, please consider giving it a ⭐!*
